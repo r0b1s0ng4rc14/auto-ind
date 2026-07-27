@@ -1,0 +1,6 @@
+{
+    "temperatura": 60,
+    "pressao": 135,
+    "rpm": 1450,
+    "motor": true
+}
