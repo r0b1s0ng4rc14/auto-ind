@@ -3,9 +3,9 @@
 ## Estudo
 
 ### Pré-requisito 
-Python >= 3.10
-Docker >= 27
-Docker Compose >=1.9
+Python >= 3.10\
+Docker >= 27\
+Docker Compose >=1.9\
 
 
 ### Como preparar o ambinte.
